@@ -64,6 +64,8 @@ Small, finished tools — each one tested and in its own repo:
 
 ### 📫 Connect With Me
 
+- 📧 Email: [zarghamullahshah7071@gmail.com](mailto:zarghamullahshah7071@gmail.com)
+- 📞 Phone: [03250997071](tel:+923250997071)
 - 💼 Fiverr: Salesforce CRM & full-stack web development gigs
 - 🎨 Portfolio: https://zarghamullahshah.github.io/Portfolio/
 - 🛍️ DigiServices: [digiservices.store](https://digiservices.store)
